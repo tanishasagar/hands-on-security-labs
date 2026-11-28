@@ -17,6 +17,7 @@ Writeups from security labs I've worked through — the vulnerability, the exact
 - [Listing the database contents (non-Oracle)](./sqli/lab8-listing-contents.md)
 - [Blind SQL injection with conditional responses](./sqli/lab9-blind-conditional-responses.md)
 - [Blind SQL injection with conditional errors](./sqli/lab10-blind-conditional-errors.md)
+- [Visible error-based SQL injection](./sqli/lab11-visible-error-based.md)
 
 ## Cross-Site Scripting (XSS)
 
