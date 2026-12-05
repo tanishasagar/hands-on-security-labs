@@ -21,6 +21,7 @@ PostgreSQL's `pg_sleep(seconds)` pauses execution for the given number of second
 This lab uses `;` to start a brand new, independent query, unlike earlier labs that used `AND` to attach a condition onto the existing query.
 
 `pg_sleep()` needs to run as its own standalone command, not squeezed into a boolean condition. If it were combined with the tracking ID query using `AND`, the database would need `pg_sleep()` to return true or false to satisfy `AND`'s requirement. But `pg_sleep()` doesn't return a boolean, so the query would throw a type error instead of running.
+
 **Note:** payloads below are shown in plain SQL for readability. When actually sent, special characters like `;` were URL-encoded (`;` became `%3B`) so they'd travel correctly through the cookie header.
 
 ## Step 1: confirm the time delay mechanism works
