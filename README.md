@@ -18,6 +18,7 @@ Writeups from security labs I've worked through — the vulnerability, the exact
 - [Blind SQL injection with conditional responses](./sqli/lab9-blind-conditional-responses.md)
 - [Blind SQL injection with conditional errors](./sqli/lab10-blind-conditional-errors.md)
 - [Visible error-based SQL injection](./sqli/lab11-visible-error-based.md)
+- [Blind SQL injection with time delays and information retrieval](./sqli/lab12-time-delays.md)
 
 ## Cross-Site Scripting (XSS)
 
