@@ -76,10 +76,12 @@ Even when an app handles errors gracefully and shows no content difference at al
 
 <details>
 <summary>Click to view screenshots</summary>
-
+  
+![Confirming the existence of username administrator](./screenshots/lab12-length.png)
 ![Confirming the password length with a time delay](./screenshots/lab12-length.png)
 ![Burp Intruder cluster bomb attack with Resource Pool set to 1 concurrent request](./screenshots/lab12-intruder.png)
 ![Lab solved, logged in as administrator](./screenshots/lab12-solved.png)
+
 
 </details>
 
